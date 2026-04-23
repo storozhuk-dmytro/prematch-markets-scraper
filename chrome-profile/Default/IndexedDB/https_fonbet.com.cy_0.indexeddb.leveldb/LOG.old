@@ -1,0 +1,4 @@
+2026/04/22-22:06:41.588 4482ce Reusing MANIFEST /Users/storm/prematch-markets-scraper/chrome-profile/Default/IndexedDB/https_fonbet.com.cy_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/22-22:06:41.588 4482ce Recovering log #142
+2026/04/22-22:06:41.589 4482ce Reusing old log /Users/storm/prematch-markets-scraper/chrome-profile/Default/IndexedDB/https_fonbet.com.cy_0.indexeddb.leveldb/000142.log 
+2026/04/22-22:06:41.633 4482ce Manual compaction at level-0 from '\x00O\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00P\x00\x00\x00' @ 0 : 0; will stop at (end)

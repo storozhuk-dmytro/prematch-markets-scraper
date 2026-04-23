@@ -1,0 +1,3943 @@
+{
+  "url": "https://cms-betting-spa-v2.bs.databet.one/en/sports/prematch/match/emma-raducanu-vs-alex-martinez-23-04",
+  "scrapedAt": "2026-04-22T19:17:02.367Z",
+  "competitors": [
+    {
+      "key": "Player1",
+      "name": "Emma Raducanu"
+    },
+    {
+      "key": "Player2",
+      "name": "Alex Martinez"
+    }
+  ],
+  "markets": [
+    {
+      "name": "Winner",
+      "lines": [
+        {
+          "prices": [
+            "2.51",
+            "1.54"
+          ],
+          "outcomeLabels": [
+            "Player1",
+            "Player2"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "label": "Player1",
+              "price": "2.51"
+            },
+            {
+              "side": "Player2",
+              "label": "Player2",
+              "price": "1.54"
+            }
+          ],
+          "display": "Player1 2.51 / Player2 1.54"
+        }
+      ]
+    },
+    {
+      "name": "1st set - winner",
+      "lines": [
+        {
+          "prices": [
+            "2.30",
+            "1.62"
+          ],
+          "outcomeLabels": [
+            "Player1",
+            "Player2"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "label": "Player1",
+              "price": "2.30"
+            },
+            {
+              "side": "Player2",
+              "label": "Player2",
+              "price": "1.62"
+            }
+          ],
+          "display": "Player1 2.30 / Player2 1.62"
+        }
+      ]
+    },
+    {
+      "name": "Total sets",
+      "lines": [
+        {
+          "prices": [
+            "2.31",
+            "1.62"
+          ],
+          "line": "2.5",
+          "outcomeLabels": [
+            "Over 2.5",
+            "Under 2.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "2.31"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.62"
+            }
+          ],
+          "display": "Total: (2.5) over 2.31 / under 1.62"
+        }
+      ]
+    },
+    {
+      "name": "1st set - total games",
+      "lines": [
+        {
+          "prices": [
+            "1.08",
+            "7.09"
+          ],
+          "line": "7.5",
+          "outcomeLabels": [
+            "Over 7.5",
+            "Under 7.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.08"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "7.09"
+            }
+          ],
+          "display": "Total: (7.5) over 1.08 / under 7.09"
+        },
+        {
+          "prices": [
+            "5.11",
+            "1.14"
+          ],
+          "line": "12.5",
+          "outcomeLabels": [
+            "Over 12.5",
+            "Under 12.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "5.11"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.14"
+            }
+          ],
+          "display": "Total: (12.5) over 5.11 / under 1.14"
+        },
+        {
+          "prices": [
+            "1.78",
+            "2.01"
+          ],
+          "line": "9.5",
+          "outcomeLabels": [
+            "Over 9.5",
+            "Under 9.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.78"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "2.01"
+            }
+          ],
+          "display": "Total: (9.5) over 1.78 / under 2.01"
+        },
+        {
+          "prices": [
+            "1.26",
+            "3.63"
+          ],
+          "line": "8.5",
+          "outcomeLabels": [
+            "Over 8.5",
+            "Under 8.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.26"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "3.63"
+            }
+          ],
+          "display": "Total: (8.5) over 1.26 / under 3.63"
+        },
+        {
+          "prices": [
+            "3.25",
+            "1.31"
+          ],
+          "line": "10.5",
+          "outcomeLabels": [
+            "Over 10.5",
+            "Under 10.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "3.25"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.31"
+            }
+          ],
+          "display": "Total: (10.5) over 3.25 / under 1.31"
+        }
+      ]
+    },
+    {
+      "name": "Set handicap",
+      "lines": [
+        {
+          "prices": [
+            "4.40",
+            "1.22"
+          ],
+          "line": "-1.5",
+          "outcomeLabels": [
+            "Player1 (-1.5)",
+            "Player2 (+1.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "-1.5",
+              "label": "Player1 (-1.5)",
+              "price": "4.40"
+            },
+            {
+              "side": "Player2",
+              "handicap": "+1.5",
+              "label": "Player2 (+1.5)",
+              "price": "1.22"
+            }
+          ],
+          "display": "Set handicap Player1 (-1.5) 4.40 / Player2 (+1.5) 1.22"
+        },
+        {
+          "prices": [
+            "1.58",
+            "2.41"
+          ],
+          "line": "1.5",
+          "outcomeLabels": [
+            "Player1 (+1.5)",
+            "Player2 (-1.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "+1.5",
+              "label": "Player1 (+1.5)",
+              "price": "1.58"
+            },
+            {
+              "side": "Player2",
+              "handicap": "-1.5",
+              "label": "Player2 (-1.5)",
+              "price": "2.41"
+            }
+          ],
+          "display": "Set handicap Player1 (+1.5) 1.58 / Player2 (-1.5) 2.41"
+        }
+      ]
+    },
+    {
+      "name": "Correct set score",
+      "lines": [
+        {
+          "prices": [
+            "4.40",
+            "5.04",
+            "2.41",
+            "3.81"
+          ],
+          "outcomeLabels": [
+            "2:0",
+            "2:1",
+            "0:2",
+            "1:2"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "2:0",
+              "price": "4.40"
+            },
+            {
+              "side": null,
+              "label": "2:1",
+              "price": "5.04"
+            },
+            {
+              "side": null,
+              "label": "0:2",
+              "price": "2.41"
+            },
+            {
+              "side": null,
+              "label": "1:2",
+              "price": "3.81"
+            }
+          ],
+          "display": "2:0 4.40 / 2:1 5.04 / 0:2 2.41 / 1:2 3.81"
+        }
+      ]
+    },
+    {
+      "name": "Game handicap",
+      "lines": [
+        {
+          "prices": [
+            "1.97",
+            "1.82"
+          ],
+          "line": "2.5",
+          "outcomeLabels": [
+            "Player1 (+2.5)",
+            "Player2 (-2.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "+2.5",
+              "label": "Player1 (+2.5)",
+              "price": "1.97"
+            },
+            {
+              "side": "Player2",
+              "handicap": "-2.5",
+              "label": "Player2 (-2.5)",
+              "price": "1.82"
+            }
+          ],
+          "display": "Game handicap Player1 (+2.5) 1.97 / Player2 (-2.5) 1.82"
+        },
+        {
+          "prices": [
+            "1.40",
+            "2.79"
+          ],
+          "line": "4.5",
+          "outcomeLabels": [
+            "Player1 (+4.5)",
+            "Player2 (-4.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "+4.5",
+              "label": "Player1 (+4.5)",
+              "price": "1.40"
+            },
+            {
+              "side": "Player2",
+              "handicap": "-4.5",
+              "label": "Player2 (-4.5)",
+              "price": "2.79"
+            }
+          ],
+          "display": "Game handicap Player1 (+4.5) 1.40 / Player2 (-4.5) 2.79"
+        },
+        {
+          "prices": [
+            "1.66",
+            "2.13"
+          ],
+          "line": "3.5",
+          "outcomeLabels": [
+            "Player1 (+3.5)",
+            "Player2 (-3.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "+3.5",
+              "label": "Player1 (+3.5)",
+              "price": "1.66"
+            },
+            {
+              "side": "Player2",
+              "handicap": "-3.5",
+              "label": "Player2 (-3.5)",
+              "price": "2.13"
+            }
+          ],
+          "display": "Game handicap Player1 (+3.5) 1.66 / Player2 (-3.5) 2.13"
+        },
+        {
+          "prices": [
+            "2.59",
+            "1.46"
+          ],
+          "line": "-0.5",
+          "outcomeLabels": [
+            "Player1 (-0.5)",
+            "Player2 (+0.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "-0.5",
+              "label": "Player1 (-0.5)",
+              "price": "2.59"
+            },
+            {
+              "side": "Player2",
+              "handicap": "+0.5",
+              "label": "Player2 (+0.5)",
+              "price": "1.46"
+            }
+          ],
+          "display": "Game handicap Player1 (-0.5) 2.59 / Player2 (+0.5) 1.46"
+        },
+        {
+          "prices": [
+            "4.75",
+            "1.16"
+          ],
+          "line": "-4.5",
+          "outcomeLabels": [
+            "Player1 (-4.5)",
+            "Player2 (+4.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "-4.5",
+              "label": "Player1 (-4.5)",
+              "price": "4.75"
+            },
+            {
+              "side": "Player2",
+              "handicap": "+4.5",
+              "label": "Player2 (+4.5)",
+              "price": "1.16"
+            }
+          ],
+          "display": "Game handicap Player1 (-4.5) 4.75 / Player2 (+4.5) 1.16"
+        },
+        {
+          "prices": [
+            "1.15",
+            "4.94"
+          ],
+          "line": "6.5",
+          "outcomeLabels": [
+            "Player1 (+6.5)",
+            "Player2 (-6.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "+6.5",
+              "label": "Player1 (+6.5)",
+              "price": "1.15"
+            },
+            {
+              "side": "Player2",
+              "handicap": "-6.5",
+              "label": "Player2 (-6.5)",
+              "price": "4.94"
+            }
+          ],
+          "display": "Game handicap Player1 (+6.5) 1.15 / Player2 (-6.5) 4.94"
+        },
+        {
+          "prices": [
+            "8.16",
+            "1.06"
+          ],
+          "line": "-6.5",
+          "outcomeLabels": [
+            "Player1 (-6.5)",
+            "Player2 (+6.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "-6.5",
+              "label": "Player1 (-6.5)",
+              "price": "8.16"
+            },
+            {
+              "side": "Player2",
+              "handicap": "+6.5",
+              "label": "Player2 (+6.5)",
+              "price": "1.06"
+            }
+          ],
+          "display": "Game handicap Player1 (-6.5) 8.16 / Player2 (+6.5) 1.06"
+        },
+        {
+          "prices": [
+            "6.16",
+            "1.10"
+          ],
+          "line": "-5.5",
+          "outcomeLabels": [
+            "Player1 (-5.5)",
+            "Player2 (+5.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "-5.5",
+              "label": "Player1 (-5.5)",
+              "price": "6.16"
+            },
+            {
+              "side": "Player2",
+              "handicap": "+5.5",
+              "label": "Player2 (+5.5)",
+              "price": "1.10"
+            }
+          ],
+          "display": "Game handicap Player1 (-5.5) 6.16 / Player2 (+5.5) 1.10"
+        },
+        {
+          "prices": [
+            "1.08",
+            "6.97"
+          ],
+          "line": "7.5",
+          "outcomeLabels": [
+            "Player1 (+7.5)",
+            "Player2 (-7.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "+7.5",
+              "label": "Player1 (+7.5)",
+              "price": "1.08"
+            },
+            {
+              "side": "Player2",
+              "handicap": "-7.5",
+              "label": "Player2 (-7.5)",
+              "price": "6.97"
+            }
+          ],
+          "display": "Game handicap Player1 (+7.5) 1.08 / Player2 (-7.5) 6.97"
+        },
+        {
+          "prices": [
+            "1.26",
+            "3.61"
+          ],
+          "line": "5.5",
+          "outcomeLabels": [
+            "Player1 (+5.5)",
+            "Player2 (-5.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "+5.5",
+              "label": "Player1 (+5.5)",
+              "price": "1.26"
+            },
+            {
+              "side": "Player2",
+              "handicap": "-5.5",
+              "label": "Player2 (-5.5)",
+              "price": "3.61"
+            }
+          ],
+          "display": "Game handicap Player1 (+5.5) 1.26 / Player2 (-5.5) 3.61"
+        },
+        {
+          "prices": [
+            "3.25",
+            "1.31"
+          ],
+          "line": "-2.5",
+          "outcomeLabels": [
+            "Player1 (-2.5)",
+            "Player2 (+2.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "-2.5",
+              "label": "Player1 (-2.5)",
+              "price": "3.25"
+            },
+            {
+              "side": "Player2",
+              "handicap": "+2.5",
+              "label": "Player2 (+2.5)",
+              "price": "1.31"
+            }
+          ],
+          "display": "Game handicap Player1 (-2.5) 3.25 / Player2 (+2.5) 1.31"
+        },
+        {
+          "prices": [
+            "2.38",
+            "1.54"
+          ],
+          "line": "0.5",
+          "outcomeLabels": [
+            "Player1 (+0.5)",
+            "Player2 (-0.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "+0.5",
+              "label": "Player1 (+0.5)",
+              "price": "2.38"
+            },
+            {
+              "side": "Player2",
+              "handicap": "-0.5",
+              "label": "Player2 (-0.5)",
+              "price": "1.54"
+            }
+          ],
+          "display": "Game handicap Player1 (+0.5) 2.38 / Player2 (-0.5) 1.54"
+        },
+        {
+          "prices": [
+            "3.79",
+            "1.24"
+          ],
+          "line": "-3.5",
+          "outcomeLabels": [
+            "Player1 (-3.5)",
+            "Player2 (+3.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "-3.5",
+              "label": "Player1 (-3.5)",
+              "price": "3.79"
+            },
+            {
+              "side": "Player2",
+              "handicap": "+3.5",
+              "label": "Player2 (+3.5)",
+              "price": "1.24"
+            }
+          ],
+          "display": "Game handicap Player1 (-3.5) 3.79 / Player2 (+3.5) 1.24"
+        },
+        {
+          "prices": [
+            "2.18",
+            "1.64"
+          ],
+          "line": "1.5",
+          "outcomeLabels": [
+            "Player1 (+1.5)",
+            "Player2 (-1.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "+1.5",
+              "label": "Player1 (+1.5)",
+              "price": "2.18"
+            },
+            {
+              "side": "Player2",
+              "handicap": "-1.5",
+              "label": "Player2 (-1.5)",
+              "price": "1.64"
+            }
+          ],
+          "display": "Game handicap Player1 (+1.5) 2.18 / Player2 (-1.5) 1.64"
+        },
+        {
+          "prices": [
+            "2.83",
+            "1.40"
+          ],
+          "line": "-1.5",
+          "outcomeLabels": [
+            "Player1 (-1.5)",
+            "Player2 (+1.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "-1.5",
+              "label": "Player1 (-1.5)",
+              "price": "2.83"
+            },
+            {
+              "side": "Player2",
+              "handicap": "+1.5",
+              "label": "Player2 (+1.5)",
+              "price": "1.40"
+            }
+          ],
+          "display": "Game handicap Player1 (-1.5) 2.83 / Player2 (+1.5) 1.40"
+        }
+      ]
+    },
+    {
+      "name": "Player2 total games",
+      "lines": [
+        {
+          "prices": [
+            "3.34",
+            "1.30"
+          ],
+          "line": "14.5",
+          "outcomeLabels": [
+            "Over 14.5",
+            "Under 14.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "3.34"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.30"
+            }
+          ],
+          "display": "Total: (14.5) over 3.34 / under 1.30"
+        },
+        {
+          "prices": [
+            "5.97",
+            "1.11"
+          ],
+          "line": "16.5",
+          "outcomeLabels": [
+            "Over 16.5",
+            "Under 16.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "5.97"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.11"
+            }
+          ],
+          "display": "Total: (16.5) over 5.97 / under 1.11"
+        },
+        {
+          "prices": [
+            "1.20",
+            "4.20"
+          ],
+          "line": "10.5",
+          "outcomeLabels": [
+            "Over 10.5",
+            "Under 10.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.20"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "4.20"
+            }
+          ],
+          "display": "Total: (10.5) over 1.20 / under 4.20"
+        },
+        {
+          "prices": [
+            "1.10",
+            "6.37"
+          ],
+          "line": "7.5",
+          "outcomeLabels": [
+            "Over 7.5",
+            "Under 7.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.10"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "6.37"
+            }
+          ],
+          "display": "Total: (7.5) over 1.10 / under 6.37"
+        },
+        {
+          "prices": [
+            "1.17",
+            "4.61"
+          ],
+          "line": "9.5",
+          "outcomeLabels": [
+            "Over 9.5",
+            "Under 9.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.17"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "4.61"
+            }
+          ],
+          "display": "Total: (9.5) over 1.17 / under 4.61"
+        },
+        {
+          "prices": [
+            "1.78",
+            "2.01"
+          ],
+          "line": "12.5",
+          "outcomeLabels": [
+            "Over 12.5",
+            "Under 12.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.78"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "2.01"
+            }
+          ],
+          "display": "Total: (12.5) over 1.78 / under 2.01"
+        },
+        {
+          "prices": [
+            "1.24",
+            "3.82"
+          ],
+          "line": "11.5",
+          "outcomeLabels": [
+            "Over 11.5",
+            "Under 11.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.24"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "3.82"
+            }
+          ],
+          "display": "Total: (11.5) over 1.24 / under 3.82"
+        },
+        {
+          "prices": [
+            "2.68",
+            "1.44"
+          ],
+          "line": "13.5",
+          "outcomeLabels": [
+            "Over 13.5",
+            "Under 13.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "2.68"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.44"
+            }
+          ],
+          "display": "Total: (13.5) over 2.68 / under 1.44"
+        },
+        {
+          "prices": [
+            "1.06",
+            "7.79"
+          ],
+          "line": "6.5",
+          "outcomeLabels": [
+            "Over 6.5",
+            "Under 6.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.06"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "7.79"
+            }
+          ],
+          "display": "Total: (6.5) over 1.06 / under 7.79"
+        },
+        {
+          "prices": [
+            "1.13",
+            "5.30"
+          ],
+          "line": "8.5",
+          "outcomeLabels": [
+            "Over 8.5",
+            "Under 8.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.13"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "5.30"
+            }
+          ],
+          "display": "Total: (8.5) over 1.13 / under 5.30"
+        },
+        {
+          "prices": [
+            "4.27",
+            "1.20"
+          ],
+          "line": "15.5",
+          "outcomeLabels": [
+            "Over 15.5",
+            "Under 15.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "4.27"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.20"
+            }
+          ],
+          "display": "Total: (15.5) over 4.27 / under 1.20"
+        },
+        {
+          "prices": [
+            "1.04",
+            "9.59"
+          ],
+          "line": "5.5",
+          "outcomeLabels": [
+            "Over 5.5",
+            "Under 5.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.04"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "9.59"
+            }
+          ],
+          "display": "Total: (5.5) over 1.04 / under 9.59"
+        },
+        {
+          "prices": [
+            "8.74",
+            "1.05"
+          ],
+          "line": "17.5",
+          "outcomeLabels": [
+            "Over 17.5",
+            "Under 17.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "8.74"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.05"
+            }
+          ],
+          "display": "Total: (17.5) over 8.74 / under 1.05"
+        }
+      ]
+    },
+    {
+      "name": "Player1 total games",
+      "lines": [
+        {
+          "prices": [
+            "1.67",
+            "2.12"
+          ],
+          "line": "11.5",
+          "outcomeLabels": [
+            "Over 11.5",
+            "Under 11.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.67"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "2.12"
+            }
+          ],
+          "display": "Total: (11.5) over 1.67 / under 2.12"
+        },
+        {
+          "prices": [
+            "4.16",
+            "1.21"
+          ],
+          "line": "14.5",
+          "outcomeLabels": [
+            "Over 14.5",
+            "Under 14.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "4.16"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.21"
+            }
+          ],
+          "display": "Total: (14.5) over 4.16 / under 1.21"
+        },
+        {
+          "prices": [
+            "1.06",
+            "7.82"
+          ],
+          "line": "4.5",
+          "outcomeLabels": [
+            "Over 4.5",
+            "Under 4.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.06"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "7.82"
+            }
+          ],
+          "display": "Total: (4.5) over 1.06 / under 7.82"
+        },
+        {
+          "prices": [
+            "1.17",
+            "4.63"
+          ],
+          "line": "6.5",
+          "outcomeLabels": [
+            "Over 6.5",
+            "Under 6.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.17"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "4.63"
+            }
+          ],
+          "display": "Total: (6.5) over 1.17 / under 4.63"
+        },
+        {
+          "prices": [
+            "1.35",
+            "3.01"
+          ],
+          "line": "8.5",
+          "outcomeLabels": [
+            "Over 8.5",
+            "Under 8.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.35"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "3.01"
+            }
+          ],
+          "display": "Total: (8.5) over 1.35 / under 3.01"
+        },
+        {
+          "prices": [
+            "7.41",
+            "1.07"
+          ],
+          "line": "16.5",
+          "outcomeLabels": [
+            "Over 16.5",
+            "Under 16.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "7.41"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.07"
+            }
+          ],
+          "display": "Total: (16.5) over 7.41 / under 1.07"
+        },
+        {
+          "prices": [
+            "1.11",
+            "5.98"
+          ],
+          "line": "5.5",
+          "outcomeLabels": [
+            "Over 5.5",
+            "Under 5.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.11"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "5.98"
+            }
+          ],
+          "display": "Total: (5.5) over 1.11 / under 5.98"
+        },
+        {
+          "prices": [
+            "2.22",
+            "1.62"
+          ],
+          "line": "12.5",
+          "outcomeLabels": [
+            "Over 12.5",
+            "Under 12.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "2.22"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.62"
+            }
+          ],
+          "display": "Total: (12.5) over 2.22 / under 1.62"
+        },
+        {
+          "prices": [
+            "3.16",
+            "1.33"
+          ],
+          "line": "13.5",
+          "outcomeLabels": [
+            "Over 13.5",
+            "Under 13.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "3.16"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.33"
+            }
+          ],
+          "display": "Total: (13.5) over 3.16 / under 1.33"
+        },
+        {
+          "prices": [
+            "1.25",
+            "3.71"
+          ],
+          "line": "7.5",
+          "outcomeLabels": [
+            "Over 7.5",
+            "Under 7.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.25"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "3.71"
+            }
+          ],
+          "display": "Total: (7.5) over 1.25 / under 3.71"
+        },
+        {
+          "prices": [
+            "1.47",
+            "2.58"
+          ],
+          "line": "9.5",
+          "outcomeLabels": [
+            "Over 9.5",
+            "Under 9.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.47"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "2.58"
+            }
+          ],
+          "display": "Total: (9.5) over 1.47 / under 2.58"
+        },
+        {
+          "prices": [
+            "5.41",
+            "1.13"
+          ],
+          "line": "15.5",
+          "outcomeLabels": [
+            "Over 15.5",
+            "Under 15.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "5.41"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.13"
+            }
+          ],
+          "display": "Total: (15.5) over 5.41 / under 1.13"
+        },
+        {
+          "prices": [
+            "1.57",
+            "2.31"
+          ],
+          "line": "10.5",
+          "outcomeLabels": [
+            "Over 10.5",
+            "Under 10.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.57"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "2.31"
+            }
+          ],
+          "display": "Total: (10.5) over 1.57 / under 2.31"
+        }
+      ]
+    },
+    {
+      "name": "Total games",
+      "lines": [
+        {
+          "prices": [
+            "1.17",
+            "4.63"
+          ],
+          "line": "17.5",
+          "outcomeLabels": [
+            "Over 17.5",
+            "Under 17.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.17"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "4.63"
+            }
+          ],
+          "display": "Total: (17.5) over 1.17 / under 4.63"
+        },
+        {
+          "prices": [
+            "1.36",
+            "2.97"
+          ],
+          "line": "19.5",
+          "outcomeLabels": [
+            "Over 19.5",
+            "Under 19.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.36"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "2.97"
+            }
+          ],
+          "display": "Total: (19.5) over 1.36 / under 2.97"
+        },
+        {
+          "prices": [
+            "2.45",
+            "1.51"
+          ],
+          "line": "25.5",
+          "outcomeLabels": [
+            "Over 25.5",
+            "Under 25.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "2.45"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.51"
+            }
+          ],
+          "display": "Total: (25.5) over 2.45 / under 1.51"
+        },
+        {
+          "prices": [
+            "9.60",
+            "1.04"
+          ],
+          "line": "33.5",
+          "outcomeLabels": [
+            "Over 33.5",
+            "Under 33.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "9.60"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.04"
+            }
+          ],
+          "display": "Total: (33.5) over 9.60 / under 1.04"
+        },
+        {
+          "prices": [
+            "1.04",
+            "8.94"
+          ],
+          "line": "15.5",
+          "outcomeLabels": [
+            "Over 15.5",
+            "Under 15.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.04"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "8.94"
+            }
+          ],
+          "display": "Total: (15.5) over 1.04 / under 8.94"
+        },
+        {
+          "prices": [
+            "7.92",
+            "1.06"
+          ],
+          "line": "32.5",
+          "outcomeLabels": [
+            "Over 32.5",
+            "Under 32.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "7.92"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.06"
+            }
+          ],
+          "display": "Total: (32.5) over 7.92 / under 1.06"
+        },
+        {
+          "prices": [
+            "1.10",
+            "6.07"
+          ],
+          "line": "16.5",
+          "outcomeLabels": [
+            "Over 16.5",
+            "Under 16.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.10"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "6.07"
+            }
+          ],
+          "display": "Total: (16.5) over 1.10 / under 6.07"
+        },
+        {
+          "prices": [
+            "6.28",
+            "1.10"
+          ],
+          "line": "31.5",
+          "outcomeLabels": [
+            "Over 31.5",
+            "Under 31.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "6.28"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.10"
+            }
+          ],
+          "display": "Total: (31.5) over 6.28 / under 1.10"
+        },
+        {
+          "prices": [
+            "1.96",
+            "1.84"
+          ],
+          "line": "22.5",
+          "outcomeLabels": [
+            "Over 22.5",
+            "Under 22.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.96"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.84"
+            }
+          ],
+          "display": "Total: (22.5) over 1.96 / under 1.84"
+        },
+        {
+          "prices": [
+            "1.67",
+            "2.12"
+          ],
+          "line": "21.5",
+          "outcomeLabels": [
+            "Over 21.5",
+            "Under 21.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.67"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "2.12"
+            }
+          ],
+          "display": "Total: (21.5) over 1.67 / under 2.12"
+        },
+        {
+          "prices": [
+            "2.22",
+            "1.61"
+          ],
+          "line": "24.5",
+          "outcomeLabels": [
+            "Over 24.5",
+            "Under 24.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "2.22"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.61"
+            }
+          ],
+          "display": "Total: (24.5) over 2.22 / under 1.61"
+        },
+        {
+          "prices": [
+            "2.78",
+            "1.41"
+          ],
+          "line": "26.5",
+          "outcomeLabels": [
+            "Over 26.5",
+            "Under 26.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "2.78"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.41"
+            }
+          ],
+          "display": "Total: (26.5) over 2.78 / under 1.41"
+        },
+        {
+          "prices": [
+            "3.08",
+            "1.34"
+          ],
+          "line": "27.5",
+          "outcomeLabels": [
+            "Over 27.5",
+            "Under 27.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "3.08"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.34"
+            }
+          ],
+          "display": "Total: (27.5) over 3.08 / under 1.34"
+        },
+        {
+          "prices": [
+            "3.56",
+            "1.27"
+          ],
+          "line": "28.5",
+          "outcomeLabels": [
+            "Over 28.5",
+            "Under 28.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "3.56"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.27"
+            }
+          ],
+          "display": "Total: (28.5) over 3.56 / under 1.27"
+        },
+        {
+          "prices": [
+            "5.09",
+            "1.14"
+          ],
+          "line": "30.5",
+          "outcomeLabels": [
+            "Over 30.5",
+            "Under 30.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "5.09"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.14"
+            }
+          ],
+          "display": "Total: (30.5) over 5.09 / under 1.14"
+        },
+        {
+          "prices": [
+            "2.13",
+            "1.67"
+          ],
+          "line": "23.5",
+          "outcomeLabels": [
+            "Over 23.5",
+            "Under 23.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "2.13"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.67"
+            }
+          ],
+          "display": "Total: (23.5) over 2.13 / under 1.67"
+        },
+        {
+          "prices": [
+            "1.52",
+            "2.44"
+          ],
+          "line": "20.5",
+          "outcomeLabels": [
+            "Over 20.5",
+            "Under 20.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.52"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "2.44"
+            }
+          ],
+          "display": "Total: (20.5) over 1.52 / under 2.44"
+        },
+        {
+          "prices": [
+            "4.22",
+            "1.20"
+          ],
+          "line": "29.5",
+          "outcomeLabels": [
+            "Over 29.5",
+            "Under 29.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "4.22"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.20"
+            }
+          ],
+          "display": "Total: (29.5) over 4.22 / under 1.20"
+        },
+        {
+          "prices": [
+            "1.26",
+            "3.64"
+          ],
+          "line": "18.5",
+          "outcomeLabels": [
+            "Over 18.5",
+            "Under 18.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.26"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "3.64"
+            }
+          ],
+          "display": "Total: (18.5) over 1.26 / under 3.64"
+        }
+      ]
+    },
+    {
+      "name": "1st set - Player1 total games",
+      "lines": [
+        {
+          "prices": [
+            "1.66",
+            "2.14"
+          ],
+          "line": "4.5",
+          "outcomeLabels": [
+            "Over 4.5",
+            "Under 4.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.66"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "2.14"
+            }
+          ],
+          "display": "Total: (4.5) over 1.66 / under 2.14"
+        },
+        {
+          "prices": [
+            "1.35",
+            "3.06"
+          ],
+          "line": "3.5",
+          "outcomeLabels": [
+            "Over 3.5",
+            "Under 3.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.35"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "3.06"
+            }
+          ],
+          "display": "Total: (3.5) over 1.35 / under 3.06"
+        },
+        {
+          "prices": [
+            "1.14",
+            "5.29"
+          ],
+          "line": "2.5",
+          "outcomeLabels": [
+            "Over 2.5",
+            "Under 2.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.14"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "5.29"
+            }
+          ],
+          "display": "Total: (2.5) over 1.14 / under 5.29"
+        },
+        {
+          "prices": [
+            "1.85",
+            "1.95"
+          ],
+          "line": "5.5",
+          "outcomeLabels": [
+            "Over 5.5",
+            "Under 5.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.85"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "1.95"
+            }
+          ],
+          "display": "Total: (5.5) over 1.85 / under 1.95"
+        }
+      ]
+    },
+    {
+      "name": "1st set - Player2 total games",
+      "lines": [
+        {
+          "prices": [
+            "1.05",
+            "8.64"
+          ],
+          "line": "2.5",
+          "outcomeLabels": [
+            "Over 2.5",
+            "Under 2.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.05"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "8.64"
+            }
+          ],
+          "display": "Total: (2.5) over 1.05 / under 8.64"
+        },
+        {
+          "prices": [
+            "1.41",
+            "2.77"
+          ],
+          "line": "5.5",
+          "outcomeLabels": [
+            "Over 5.5",
+            "Under 5.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.41"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "2.77"
+            }
+          ],
+          "display": "Total: (5.5) over 1.41 / under 2.77"
+        },
+        {
+          "prices": [
+            "1.33",
+            "3.17"
+          ],
+          "line": "4.5",
+          "outcomeLabels": [
+            "Over 4.5",
+            "Under 4.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.33"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "3.17"
+            }
+          ],
+          "display": "Total: (4.5) over 1.33 / under 3.17"
+        },
+        {
+          "prices": [
+            "1.17",
+            "4.72"
+          ],
+          "line": "3.5",
+          "outcomeLabels": [
+            "Over 3.5",
+            "Under 3.5"
+          ],
+          "outcomes": [
+            {
+              "side": "over",
+              "label": "over",
+              "price": "1.17"
+            },
+            {
+              "side": "under",
+              "label": "under",
+              "price": "4.72"
+            }
+          ],
+          "display": "Total: (3.5) over 1.17 / under 4.72"
+        }
+      ]
+    },
+    {
+      "name": "Player1 to win + total games",
+      "lines": [
+        {
+          "prices": [
+            "3.11",
+            "9.46"
+          ],
+          "line": "18.5",
+          "outcomeLabels": [
+            "Over 18.5",
+            "Under 18.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 18.5",
+              "price": "3.11"
+            },
+            {
+              "side": null,
+              "label": "Under 18.5",
+              "price": "9.46"
+            }
+          ],
+          "display": "Over 18.5 3.11 / Under 18.5 9.46"
+        },
+        {
+          "prices": [
+            "6.06",
+            "3.83"
+          ],
+          "line": "26.5",
+          "outcomeLabels": [
+            "Over 26.5",
+            "Under 26.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 26.5",
+              "price": "6.06"
+            },
+            {
+              "side": null,
+              "label": "Under 26.5",
+              "price": "3.83"
+            }
+          ],
+          "display": "Over 26.5 6.06 / Under 26.5 3.83"
+        },
+        {
+          "prices": [
+            "14.24",
+            "2.77"
+          ],
+          "line": "32.5",
+          "outcomeLabels": [
+            "Over 32.5",
+            "Under 32.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 32.5",
+              "price": "14.24"
+            },
+            {
+              "side": null,
+              "label": "Under 32.5",
+              "price": "2.77"
+            }
+          ],
+          "display": "Over 32.5 14.24 / Under 32.5 2.77"
+        },
+        {
+          "prices": [
+            "4.44",
+            "4.98"
+          ],
+          "line": "22.5",
+          "outcomeLabels": [
+            "Over 22.5",
+            "Under 22.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 22.5",
+              "price": "4.44"
+            },
+            {
+              "side": null,
+              "label": "Under 22.5",
+              "price": "4.98"
+            }
+          ],
+          "display": "Over 22.5 4.44 / Under 22.5 4.98"
+        },
+        {
+          "prices": [
+            "10.15",
+            "3.04"
+          ],
+          "line": "30.5",
+          "outcomeLabels": [
+            "Over 30.5",
+            "Under 30.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 30.5",
+              "price": "10.15"
+            },
+            {
+              "side": null,
+              "label": "Under 30.5",
+              "price": "3.04"
+            }
+          ],
+          "display": "Over 30.5 10.15 / Under 30.5 3.04"
+        },
+        {
+          "prices": [
+            "5.37",
+            "4.17"
+          ],
+          "line": "25.5",
+          "outcomeLabels": [
+            "Over 25.5",
+            "Under 25.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 25.5",
+              "price": "5.37"
+            },
+            {
+              "side": null,
+              "label": "Under 25.5",
+              "price": "4.17"
+            }
+          ],
+          "display": "Over 25.5 5.37 / Under 25.5 4.17"
+        },
+        {
+          "prices": [
+            "3.96",
+            "5.76"
+          ],
+          "line": "21.5",
+          "outcomeLabels": [
+            "Over 21.5",
+            "Under 21.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 21.5",
+              "price": "3.96"
+            },
+            {
+              "side": null,
+              "label": "Under 21.5",
+              "price": "5.76"
+            }
+          ],
+          "display": "Over 21.5 3.96 / Under 21.5 5.76"
+        },
+        {
+          "prices": [
+            "7.52",
+            "3.40"
+          ],
+          "line": "28.5",
+          "outcomeLabels": [
+            "Over 28.5",
+            "Under 28.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 28.5",
+              "price": "7.52"
+            },
+            {
+              "side": null,
+              "label": "Under 28.5",
+              "price": "3.40"
+            }
+          ],
+          "display": "Over 28.5 7.52 / Under 28.5 3.40"
+        },
+        {
+          "prices": [
+            "11.96",
+            "2.89"
+          ],
+          "line": "31.5",
+          "outcomeLabels": [
+            "Over 31.5",
+            "Under 31.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 31.5",
+              "price": "11.96"
+            },
+            {
+              "side": null,
+              "label": "Under 31.5",
+              "price": "2.89"
+            }
+          ],
+          "display": "Over 31.5 11.96 / Under 31.5 2.89"
+        },
+        {
+          "prices": [
+            "4.77",
+            "4.62"
+          ],
+          "line": "23.5",
+          "outcomeLabels": [
+            "Over 23.5",
+            "Under 23.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 23.5",
+              "price": "4.77"
+            },
+            {
+              "side": null,
+              "label": "Under 23.5",
+              "price": "4.62"
+            }
+          ],
+          "display": "Over 23.5 4.77 / Under 23.5 4.62"
+        },
+        {
+          "prices": [
+            "6.62",
+            "3.63"
+          ],
+          "line": "27.5",
+          "outcomeLabels": [
+            "Over 27.5",
+            "Under 27.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 27.5",
+              "price": "6.62"
+            },
+            {
+              "side": null,
+              "label": "Under 27.5",
+              "price": "3.63"
+            }
+          ],
+          "display": "Over 27.5 6.62 / Under 27.5 3.63"
+        },
+        {
+          "prices": [
+            "19.80",
+            "2.54"
+          ],
+          "line": "36.5",
+          "outcomeLabels": [
+            "Over 36.5",
+            "Under 36.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 36.5",
+              "price": "19.80"
+            },
+            {
+              "side": null,
+              "label": "Under 36.5",
+              "price": "2.54"
+            }
+          ],
+          "display": "Over 36.5 19.80 / Under 36.5 2.54"
+        },
+        {
+          "prices": [
+            "2.64",
+            "17.53"
+          ],
+          "line": "15.5",
+          "outcomeLabels": [
+            "Over 15.5",
+            "Under 15.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 15.5",
+              "price": "2.64"
+            },
+            {
+              "side": null,
+              "label": "Under 15.5",
+              "price": "17.53"
+            }
+          ],
+          "display": "Over 15.5 2.64 / Under 15.5 17.53"
+        },
+        {
+          "prices": [
+            "8.69",
+            "3.20"
+          ],
+          "line": "29.5",
+          "outcomeLabels": [
+            "Over 29.5",
+            "Under 29.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 29.5",
+              "price": "8.69"
+            },
+            {
+              "side": null,
+              "label": "Under 29.5",
+              "price": "3.20"
+            }
+          ],
+          "display": "Over 29.5 8.69 / Under 29.5 3.20"
+        },
+        {
+          "prices": [
+            "3.64",
+            "6.61"
+          ],
+          "line": "20.5",
+          "outcomeLabels": [
+            "Over 20.5",
+            "Under 20.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 20.5",
+              "price": "3.64"
+            },
+            {
+              "side": null,
+              "label": "Under 20.5",
+              "price": "6.61"
+            }
+          ],
+          "display": "Over 20.5 3.64 / Under 20.5 6.61"
+        },
+        {
+          "prices": [
+            "16.20",
+            "2.69"
+          ],
+          "line": "33.5",
+          "outcomeLabels": [
+            "Over 33.5",
+            "Under 33.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 33.5",
+              "price": "16.20"
+            },
+            {
+              "side": null,
+              "label": "Under 33.5",
+              "price": "2.69"
+            }
+          ],
+          "display": "Over 33.5 16.20 / Under 33.5 2.69"
+        },
+        {
+          "prices": [
+            "18.18",
+            "2.62"
+          ],
+          "line": "34.5",
+          "outcomeLabels": [
+            "Over 34.5",
+            "Under 34.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 34.5",
+              "price": "18.18"
+            },
+            {
+              "side": null,
+              "label": "Under 34.5",
+              "price": "2.62"
+            }
+          ],
+          "display": "Over 34.5 18.18 / Under 34.5 2.62"
+        },
+        {
+          "prices": [
+            "2.78",
+            "14.09"
+          ],
+          "line": "16.5",
+          "outcomeLabels": [
+            "Over 16.5",
+            "Under 16.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 16.5",
+              "price": "2.78"
+            },
+            {
+              "side": null,
+              "label": "Under 16.5",
+              "price": "14.09"
+            }
+          ],
+          "display": "Over 16.5 2.78 / Under 16.5 14.09"
+        },
+        {
+          "prices": [
+            "3.34",
+            "7.83"
+          ],
+          "line": "19.5",
+          "outcomeLabels": [
+            "Over 19.5",
+            "Under 19.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 19.5",
+              "price": "3.34"
+            },
+            {
+              "side": null,
+              "label": "Under 19.5",
+              "price": "7.83"
+            }
+          ],
+          "display": "Over 19.5 3.34 / Under 19.5 7.83"
+        },
+        {
+          "prices": [
+            "2.92",
+            "11.56"
+          ],
+          "line": "17.5",
+          "outcomeLabels": [
+            "Over 17.5",
+            "Under 17.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 17.5",
+              "price": "2.92"
+            },
+            {
+              "side": null,
+              "label": "Under 17.5",
+              "price": "11.56"
+            }
+          ],
+          "display": "Over 17.5 2.92 / Under 17.5 11.56"
+        }
+      ]
+    },
+    {
+      "name": "Player2 to win + total games",
+      "lines": [
+        {
+          "prices": [
+            "3.77",
+            "2.43"
+          ],
+          "line": "24.5",
+          "outcomeLabels": [
+            "Over 24.5",
+            "Under 24.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 24.5",
+              "price": "3.77"
+            },
+            {
+              "side": null,
+              "label": "Under 24.5",
+              "price": "2.43"
+            }
+          ],
+          "display": "Over 24.5 3.77 / Under 24.5 2.43"
+        },
+        {
+          "prices": [
+            "19.25",
+            "1.56"
+          ],
+          "line": "35.5",
+          "outcomeLabels": [
+            "Over 35.5",
+            "Under 35.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 35.5",
+              "price": "19.25"
+            },
+            {
+              "side": null,
+              "label": "Under 35.5",
+              "price": "1.56"
+            }
+          ],
+          "display": "Over 35.5 19.25 / Under 35.5 1.56"
+        },
+        {
+          "prices": [
+            "1.89",
+            "6.70"
+          ],
+          "line": "17.5",
+          "outcomeLabels": [
+            "Over 17.5",
+            "Under 17.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 17.5",
+              "price": "1.89"
+            },
+            {
+              "side": null,
+              "label": "Under 17.5",
+              "price": "6.70"
+            }
+          ],
+          "display": "Over 17.5 1.89 / Under 17.5 6.70"
+        },
+        {
+          "prices": [
+            "8.56",
+            "1.78"
+          ],
+          "line": "30.5",
+          "outcomeLabels": [
+            "Over 30.5",
+            "Under 30.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 30.5",
+              "price": "8.56"
+            },
+            {
+              "side": null,
+              "label": "Under 30.5",
+              "price": "1.78"
+            }
+          ],
+          "display": "Over 30.5 8.56 / Under 30.5 1.78"
+        },
+        {
+          "prices": [
+            "4.17",
+            "2.28"
+          ],
+          "line": "25.5",
+          "outcomeLabels": [
+            "Over 25.5",
+            "Under 25.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 25.5",
+              "price": "4.17"
+            },
+            {
+              "side": null,
+              "label": "Under 25.5",
+              "price": "2.28"
+            }
+          ],
+          "display": "Over 25.5 4.17 / Under 25.5 2.28"
+        },
+        {
+          "prices": [
+            "10.45",
+            "1.71"
+          ],
+          "line": "31.5",
+          "outcomeLabels": [
+            "Over 31.5",
+            "Under 31.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 31.5",
+              "price": "10.45"
+            },
+            {
+              "side": null,
+              "label": "Under 31.5",
+              "price": "1.71"
+            }
+          ],
+          "display": "Over 31.5 10.45 / Under 31.5 1.71"
+        },
+        {
+          "prices": [
+            "1.59",
+            "17.18"
+          ],
+          "line": "14.5",
+          "outcomeLabels": [
+            "Over 14.5",
+            "Under 14.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 14.5",
+              "price": "1.59"
+            },
+            {
+              "side": null,
+              "label": "Under 14.5",
+              "price": "17.18"
+            }
+          ],
+          "display": "Over 14.5 1.59 / Under 14.5 17.18"
+        },
+        {
+          "prices": [
+            "2.22",
+            "4.40"
+          ],
+          "line": "19.5",
+          "outcomeLabels": [
+            "Over 19.5",
+            "Under 19.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 19.5",
+              "price": "2.22"
+            },
+            {
+              "side": null,
+              "label": "Under 19.5",
+              "price": "4.40"
+            }
+          ],
+          "display": "Over 19.5 2.22 / Under 19.5 4.40"
+        },
+        {
+          "prices": [
+            "6.04",
+            "1.95"
+          ],
+          "line": "28.5",
+          "outcomeLabels": [
+            "Over 28.5",
+            "Under 28.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 28.5",
+              "price": "6.04"
+            },
+            {
+              "side": null,
+              "label": "Under 28.5",
+              "price": "1.95"
+            }
+          ],
+          "display": "Over 28.5 6.04 / Under 28.5 1.95"
+        },
+        {
+          "prices": [
+            "15.09",
+            "1.62"
+          ],
+          "line": "33.5",
+          "outcomeLabels": [
+            "Over 33.5",
+            "Under 33.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 33.5",
+              "price": "15.09"
+            },
+            {
+              "side": null,
+              "label": "Under 33.5",
+              "price": "1.62"
+            }
+          ],
+          "display": "Over 33.5 15.09 / Under 33.5 1.62"
+        },
+        {
+          "prices": [
+            "4.71",
+            "2.15"
+          ],
+          "line": "26.5",
+          "outcomeLabels": [
+            "Over 26.5",
+            "Under 26.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 26.5",
+              "price": "4.71"
+            },
+            {
+              "side": null,
+              "label": "Under 26.5",
+              "price": "2.15"
+            }
+          ],
+          "display": "Over 26.5 4.71 / Under 26.5 2.15"
+        },
+        {
+          "prices": [
+            "3.60",
+            "2.50"
+          ],
+          "line": "23.5",
+          "outcomeLabels": [
+            "Over 23.5",
+            "Under 23.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 23.5",
+              "price": "3.60"
+            },
+            {
+              "side": null,
+              "label": "Under 23.5",
+              "price": "2.50"
+            }
+          ],
+          "display": "Over 23.5 3.60 / Under 23.5 2.50"
+        },
+        {
+          "prices": [
+            "17.48",
+            "1.59"
+          ],
+          "line": "34.5",
+          "outcomeLabels": [
+            "Over 34.5",
+            "Under 34.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 34.5",
+              "price": "17.48"
+            },
+            {
+              "side": null,
+              "label": "Under 34.5",
+              "price": "1.59"
+            }
+          ],
+          "display": "Over 34.5 17.48 / Under 34.5 1.59"
+        },
+        {
+          "prices": [
+            "1.77",
+            "8.70"
+          ],
+          "line": "16.5",
+          "outcomeLabels": [
+            "Over 16.5",
+            "Under 16.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 16.5",
+              "price": "1.77"
+            },
+            {
+              "side": null,
+              "label": "Under 16.5",
+              "price": "8.70"
+            }
+          ],
+          "display": "Over 16.5 1.77 / Under 16.5 8.70"
+        },
+        {
+          "prices": [
+            "1.66",
+            "12.58"
+          ],
+          "line": "15.5",
+          "outcomeLabels": [
+            "Over 15.5",
+            "Under 15.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 15.5",
+              "price": "1.66"
+            },
+            {
+              "side": null,
+              "label": "Under 15.5",
+              "price": "12.58"
+            }
+          ],
+          "display": "Over 15.5 1.66 / Under 15.5 12.58"
+        },
+        {
+          "prices": [
+            "12.84",
+            "1.65"
+          ],
+          "line": "32.5",
+          "outcomeLabels": [
+            "Over 32.5",
+            "Under 32.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 32.5",
+              "price": "12.84"
+            },
+            {
+              "side": null,
+              "label": "Under 32.5",
+              "price": "1.65"
+            }
+          ],
+          "display": "Over 32.5 12.84 / Under 32.5 1.65"
+        },
+        {
+          "prices": [
+            "3.22",
+            "2.72"
+          ],
+          "line": "22.5",
+          "outcomeLabels": [
+            "Over 22.5",
+            "Under 22.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 22.5",
+              "price": "3.22"
+            },
+            {
+              "side": null,
+              "label": "Under 22.5",
+              "price": "2.72"
+            }
+          ],
+          "display": "Over 22.5 3.22 / Under 22.5 2.72"
+        },
+        {
+          "prices": [
+            "5.22",
+            "2.05"
+          ],
+          "line": "27.5",
+          "outcomeLabels": [
+            "Over 27.5",
+            "Under 27.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 27.5",
+              "price": "5.22"
+            },
+            {
+              "side": null,
+              "label": "Under 27.5",
+              "price": "2.05"
+            }
+          ],
+          "display": "Over 27.5 5.22 / Under 27.5 2.05"
+        },
+        {
+          "prices": [
+            "2.04",
+            "5.33"
+          ],
+          "line": "18.5",
+          "outcomeLabels": [
+            "Over 18.5",
+            "Under 18.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 18.5",
+              "price": "2.04"
+            },
+            {
+              "side": null,
+              "label": "Under 18.5",
+              "price": "5.33"
+            }
+          ],
+          "display": "Over 18.5 2.04 / Under 18.5 5.33"
+        },
+        {
+          "prices": [
+            "2.76",
+            "3.18"
+          ],
+          "line": "21.5",
+          "outcomeLabels": [
+            "Over 21.5",
+            "Under 21.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 21.5",
+              "price": "2.76"
+            },
+            {
+              "side": null,
+              "label": "Under 21.5",
+              "price": "3.18"
+            }
+          ],
+          "display": "Over 21.5 2.76 / Under 21.5 3.18"
+        },
+        {
+          "prices": [
+            "7.12",
+            "1.86"
+          ],
+          "line": "29.5",
+          "outcomeLabels": [
+            "Over 29.5",
+            "Under 29.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 29.5",
+              "price": "7.12"
+            },
+            {
+              "side": null,
+              "label": "Under 29.5",
+              "price": "1.86"
+            }
+          ],
+          "display": "Over 29.5 7.12 / Under 29.5 1.86"
+        },
+        {
+          "prices": [
+            "2.49",
+            "3.62"
+          ],
+          "line": "20.5",
+          "outcomeLabels": [
+            "Over 20.5",
+            "Under 20.5"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Over 20.5",
+              "price": "2.49"
+            },
+            {
+              "side": null,
+              "label": "Under 20.5",
+              "price": "3.62"
+            }
+          ],
+          "display": "Over 20.5 2.49 / Under 20.5 3.62"
+        }
+      ]
+    },
+    {
+      "name": "Set1/Match",
+      "lines": [
+        {
+          "prices": [
+            "3.16",
+            "6.86",
+            "9.00",
+            "1.88"
+          ],
+          "outcomeLabels": [
+            "1/1",
+            "1/2",
+            "2/1",
+            "2/2"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "1/1",
+              "price": "3.16"
+            },
+            {
+              "side": null,
+              "label": "1/2",
+              "price": "6.86"
+            },
+            {
+              "side": null,
+              "label": "2/1",
+              "price": "9.00"
+            },
+            {
+              "side": null,
+              "label": "2/2",
+              "price": "1.88"
+            }
+          ],
+          "display": "1/1 3.16 / 1/2 6.86 / 2/1 9.00 / 2/2 1.88"
+        }
+      ]
+    },
+    {
+      "name": "Set with more games",
+      "lines": [
+        {
+          "prices": [
+            "2.00",
+            "5.73",
+            "2.48"
+          ],
+          "outcomeLabels": [
+            "1st set",
+            "Equal",
+            "2nd set"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "1st set",
+              "price": "2.00"
+            },
+            {
+              "side": null,
+              "label": "Equal",
+              "price": "5.73"
+            },
+            {
+              "side": null,
+              "label": "2nd set",
+              "price": "2.48"
+            }
+          ],
+          "display": "1st set 2.00 / Equal 5.73 / 2nd set 2.48"
+        }
+      ]
+    },
+    {
+      "name": "Player will be behind on sets but will win the match",
+      "lines": [
+        {
+          "prices": [
+            "3.16",
+            "1.36"
+          ],
+          "outcomeLabels": [
+            "Yes",
+            "No"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Yes",
+              "price": "3.16"
+            },
+            {
+              "side": null,
+              "label": "No",
+              "price": "1.36"
+            }
+          ],
+          "display": "Yes 3.16 / No 1.36"
+        }
+      ]
+    },
+    {
+      "name": "1st set - game handicap",
+      "lines": [
+        {
+          "prices": [
+            "2.77",
+            "1.41"
+          ],
+          "line": "-1.5",
+          "outcomeLabels": [
+            "Player1 (-1.5)",
+            "Player2 (+1.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "-1.5",
+              "label": "Player1 (-1.5)",
+              "price": "2.77"
+            },
+            {
+              "side": "Player2",
+              "handicap": "+1.5",
+              "label": "Player2 (+1.5)",
+              "price": "1.41"
+            }
+          ],
+          "display": "1st set - Game handicap Player1 (-1.5) 2.77 / Player2 (+1.5) 1.41"
+        },
+        {
+          "prices": [
+            "1.85",
+            "1.95"
+          ],
+          "line": "1.5",
+          "outcomeLabels": [
+            "Player1 (+1.5)",
+            "Player2 (-1.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "+1.5",
+              "label": "Player1 (+1.5)",
+              "price": "1.85"
+            },
+            {
+              "side": "Player2",
+              "handicap": "-1.5",
+              "label": "Player2 (-1.5)",
+              "price": "1.95"
+            }
+          ],
+          "display": "1st set - Game handicap Player1 (+1.5) 1.85 / Player2 (-1.5) 1.95"
+        },
+        {
+          "prices": [
+            "1.14",
+            "5.29"
+          ],
+          "line": "3.5",
+          "outcomeLabels": [
+            "Player1 (+3.5)",
+            "Player2 (-3.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "+3.5",
+              "label": "Player1 (+3.5)",
+              "price": "1.14"
+            },
+            {
+              "side": "Player2",
+              "handicap": "-3.5",
+              "label": "Player2 (-3.5)",
+              "price": "5.29"
+            }
+          ],
+          "display": "1st set - Game handicap Player1 (+3.5) 1.14 / Player2 (-3.5) 5.29"
+        },
+        {
+          "prices": [
+            "4.72",
+            "1.17"
+          ],
+          "line": "-2.5",
+          "outcomeLabels": [
+            "Player1 (-2.5)",
+            "Player2 (+2.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "-2.5",
+              "label": "Player1 (-2.5)",
+              "price": "4.72"
+            },
+            {
+              "side": "Player2",
+              "handicap": "+2.5",
+              "label": "Player2 (+2.5)",
+              "price": "1.17"
+            }
+          ],
+          "display": "1st set - Game handicap Player1 (-2.5) 4.72 / Player2 (+2.5) 1.17"
+        },
+        {
+          "prices": [
+            "8.64",
+            "1.05"
+          ],
+          "line": "-3.5",
+          "outcomeLabels": [
+            "Player1 (-3.5)",
+            "Player2 (+3.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "-3.5",
+              "label": "Player1 (-3.5)",
+              "price": "8.64"
+            },
+            {
+              "side": "Player2",
+              "handicap": "+3.5",
+              "label": "Player2 (+3.5)",
+              "price": "1.05"
+            }
+          ],
+          "display": "1st set - Game handicap Player1 (-3.5) 8.64 / Player2 (+3.5) 1.05"
+        },
+        {
+          "prices": [
+            "1.35",
+            "3.06"
+          ],
+          "line": "2.5",
+          "outcomeLabels": [
+            "Player1 (+2.5)",
+            "Player2 (-2.5)"
+          ],
+          "outcomes": [
+            {
+              "side": "Player1",
+              "handicap": "+2.5",
+              "label": "Player1 (+2.5)",
+              "price": "1.35"
+            },
+            {
+              "side": "Player2",
+              "handicap": "-2.5",
+              "label": "Player2 (-2.5)",
+              "price": "3.06"
+            }
+          ],
+          "display": "1st set - Game handicap Player1 (+2.5) 1.35 / Player2 (-2.5) 3.06"
+        }
+      ]
+    },
+    {
+      "name": "1st set - correct score",
+      "lines": [
+        {
+          "prices": [
+            "31.25",
+            "30.38",
+            "13.30",
+            "7.78",
+            "7.54",
+            "13.57",
+            "8.94",
+            "19.03",
+            "18.58",
+            "8.05",
+            "6.02",
+            "5.96",
+            "11.65",
+            "7.59"
+          ],
+          "outcomeLabels": [
+            "6:0",
+            "6:1",
+            "6:2",
+            "6:3",
+            "6:4",
+            "7:5",
+            "7:6",
+            "0:6",
+            "1:6",
+            "2:6",
+            "3:6",
+            "4:6",
+            "5:7",
+            "6:7"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "6:0",
+              "price": "31.25"
+            },
+            {
+              "side": null,
+              "label": "6:1",
+              "price": "30.38"
+            },
+            {
+              "side": null,
+              "label": "6:2",
+              "price": "13.30"
+            },
+            {
+              "side": null,
+              "label": "6:3",
+              "price": "7.78"
+            },
+            {
+              "side": null,
+              "label": "6:4",
+              "price": "7.54"
+            },
+            {
+              "side": null,
+              "label": "7:5",
+              "price": "13.57"
+            },
+            {
+              "side": null,
+              "label": "7:6",
+              "price": "8.94"
+            },
+            {
+              "side": null,
+              "label": "0:6",
+              "price": "19.03"
+            },
+            {
+              "side": null,
+              "label": "1:6",
+              "price": "18.58"
+            },
+            {
+              "side": null,
+              "label": "2:6",
+              "price": "8.05"
+            },
+            {
+              "side": null,
+              "label": "3:6",
+              "price": "6.02"
+            },
+            {
+              "side": null,
+              "label": "4:6",
+              "price": "5.96"
+            },
+            {
+              "side": null,
+              "label": "5:7",
+              "price": "11.65"
+            },
+            {
+              "side": null,
+              "label": "6:7",
+              "price": "7.59"
+            }
+          ],
+          "display": "6:0 31.25 / 6:1 30.38 / 6:2 13.30 / 6:3 7.78 / 6:4 7.54 / 7:5 13.57 / 7:6 8.94 / 0:6 19.03 / 1:6 18.58 / 2:6 8.05 / 3:6 6.02 / 4:6 5.96 / 5:7 11.65 / 6:7 7.59"
+        }
+      ]
+    },
+    {
+      "name": "Odd/Even sets",
+      "lines": [
+        {
+          "prices": [
+            "2.31",
+            "1.62"
+          ],
+          "outcomeLabels": [
+            "Odd",
+            "Even"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Odd",
+              "price": "2.31"
+            },
+            {
+              "side": null,
+              "label": "Even",
+              "price": "1.62"
+            }
+          ],
+          "display": "Odd 2.31 / Even 1.62"
+        }
+      ]
+    },
+    {
+      "name": "Odd/even games",
+      "lines": [
+        {
+          "prices": [
+            "1.98",
+            "1.84"
+          ],
+          "outcomeLabels": [
+            "Odd",
+            "Even"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Odd",
+              "price": "1.98"
+            },
+            {
+              "side": null,
+              "label": "Even",
+              "price": "1.84"
+            }
+          ],
+          "display": "Odd 1.98 / Even 1.84"
+        }
+      ]
+    },
+    {
+      "name": "1st set - odd/even games",
+      "lines": [
+        {
+          "prices": [
+            "2.03",
+            "1.80"
+          ],
+          "outcomeLabels": [
+            "Odd",
+            "Even"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Odd",
+              "price": "2.03"
+            },
+            {
+              "side": null,
+              "label": "Even",
+              "price": "1.80"
+            }
+          ],
+          "display": "Odd 2.03 / Even 1.80"
+        }
+      ]
+    },
+    {
+      "name": "Exact Total Sets",
+      "lines": [
+        {
+          "prices": [
+            "1.62",
+            "2.31"
+          ],
+          "outcomeLabels": [
+            "Total sets 2",
+            "Total sets 3"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Total sets 2",
+              "price": "1.62"
+            },
+            {
+              "side": null,
+              "label": "Total sets 3",
+              "price": "2.31"
+            }
+          ],
+          "display": "Total sets 2 1.62 / Total sets 3 2.31"
+        }
+      ]
+    },
+    {
+      "name": "Player1 To Win Set",
+      "lines": [
+        {
+          "prices": [
+            "1.58",
+            "2.41"
+          ],
+          "outcomeLabels": [
+            "Yes",
+            "No"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Yes",
+              "price": "1.58"
+            },
+            {
+              "side": null,
+              "label": "No",
+              "price": "2.41"
+            }
+          ],
+          "display": "Yes 1.58 / No 2.41"
+        }
+      ]
+    },
+    {
+      "name": "Player2 To Win Set",
+      "lines": [
+        {
+          "prices": [
+            "1.22",
+            "4.40"
+          ],
+          "outcomeLabels": [
+            "Yes",
+            "No"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Yes",
+              "price": "1.22"
+            },
+            {
+              "side": null,
+              "label": "No",
+              "price": "4.40"
+            }
+          ],
+          "display": "Yes 1.22 / No 4.40"
+        }
+      ]
+    },
+    {
+      "name": "Player1 Will Be Behind On Sets But Will Win The Match",
+      "lines": [
+        {
+          "prices": [
+            "5.04",
+            "1.17"
+          ],
+          "outcomeLabels": [
+            "Yes",
+            "No"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Yes",
+              "price": "5.04"
+            },
+            {
+              "side": null,
+              "label": "No",
+              "price": "1.17"
+            }
+          ],
+          "display": "Yes 5.04 / No 1.17"
+        }
+      ]
+    },
+    {
+      "name": "Player2 Will Be Behind On Sets But Will Win The Match",
+      "lines": [
+        {
+          "prices": [
+            "6.86",
+            "1.11"
+          ],
+          "outcomeLabels": [
+            "Yes",
+            "No"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Yes",
+              "price": "6.86"
+            },
+            {
+              "side": null,
+              "label": "No",
+              "price": "1.11"
+            }
+          ],
+          "display": "Yes 6.86 / No 1.11"
+        }
+      ]
+    },
+    {
+      "name": "Player1 Win In Straight Sets",
+      "lines": [
+        {
+          "prices": [
+            "4.40",
+            "1.22"
+          ],
+          "outcomeLabels": [
+            "Yes",
+            "No"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Yes",
+              "price": "4.40"
+            },
+            {
+              "side": null,
+              "label": "No",
+              "price": "1.22"
+            }
+          ],
+          "display": "Yes 4.40 / No 1.22"
+        }
+      ]
+    },
+    {
+      "name": "Player2 Win In Straight Sets",
+      "lines": [
+        {
+          "prices": [
+            "2.41",
+            "1.58"
+          ],
+          "outcomeLabels": [
+            "Yes",
+            "No"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Yes",
+              "price": "2.41"
+            },
+            {
+              "side": null,
+              "label": "No",
+              "price": "1.58"
+            }
+          ],
+          "display": "Yes 2.41 / No 1.58"
+        }
+      ]
+    },
+    {
+      "name": "Results by sets",
+      "lines": [
+        {
+          "prices": [
+            "8.51",
+            "6.86",
+            "9.00",
+            "6.89",
+            "4.40",
+            "2.41"
+          ],
+          "outcomeLabels": [
+            "Player1/Player2/Player1",
+            "Player1/Player2/Player2",
+            "Player2/Player1/Player1",
+            "Player2/Player1/Player2",
+            "Player1/Player1",
+            "Player2/Player2"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "Player1/Player2/Player1",
+              "price": "8.51"
+            },
+            {
+              "side": null,
+              "label": "Player1/Player2/Player2",
+              "price": "6.86"
+            },
+            {
+              "side": null,
+              "label": "Player2/Player1/Player1",
+              "price": "9.00"
+            },
+            {
+              "side": null,
+              "label": "Player2/Player1/Player2",
+              "price": "6.89"
+            },
+            {
+              "side": null,
+              "label": "Player1/Player1",
+              "price": "4.40"
+            },
+            {
+              "side": null,
+              "label": "Player2/Player2",
+              "price": "2.41"
+            }
+          ],
+          "display": "Player1/Player2/Player1 8.51 / Player1/Player2/Player2 6.86 / Player2/Player1/Player1 9.00 / Player2/Player1/Player2 6.89 / Player1/Player1 4.40 / Player2/Player2 2.41"
+        }
+      ]
+    },
+    {
+      "name": "1st set - Break Point In A Game",
+      "lines": [
+        {
+          "prices": [
+            "1.90",
+            "1.90"
+          ],
+          "line": "1",
+          "outcomeLabels": [
+            "yes 1",
+            "no 1"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "yes 1",
+              "price": "1.90"
+            },
+            {
+              "side": null,
+              "label": "no 1",
+              "price": "1.90"
+            }
+          ],
+          "display": "yes 1 1.90 / no 1 1.90"
+        },
+        {
+          "prices": [
+            "1.90",
+            "1.90"
+          ],
+          "line": "2",
+          "outcomeLabels": [
+            "yes 2",
+            "no 2"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "yes 2",
+              "price": "1.90"
+            },
+            {
+              "side": null,
+              "label": "no 2",
+              "price": "1.90"
+            }
+          ],
+          "display": "yes 2 1.90 / no 2 1.90"
+        }
+      ]
+    },
+    {
+      "name": "1st set - Intermediate Result Of Set",
+      "lines": [
+        {
+          "prices": [
+            "20.00",
+            "20.00",
+            "1.00"
+          ],
+          "line": "2",
+          "outcomeLabels": [
+            "2 Player1",
+            "2 draw",
+            "2 Player2"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "2 Player1",
+              "price": "20.00"
+            },
+            {
+              "side": null,
+              "label": "2 draw",
+              "price": "20.00"
+            },
+            {
+              "side": null,
+              "label": "2 Player2",
+              "price": "1.00"
+            }
+          ],
+          "display": "2 Player1 20.00 / 2 draw 20.00 / 2 Player2 1.00"
+        },
+        {
+          "prices": [
+            "8.87",
+            "2.97",
+            "1.59"
+          ],
+          "line": "6",
+          "outcomeLabels": [
+            "6 Player1",
+            "6 draw",
+            "6 Player2"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "6 Player1",
+              "price": "8.87"
+            },
+            {
+              "side": null,
+              "label": "6 draw",
+              "price": "2.97"
+            },
+            {
+              "side": null,
+              "label": "6 Player2",
+              "price": "1.59"
+            }
+          ],
+          "display": "6 Player1 8.87 / 6 draw 2.97 / 6 Player2 1.59"
+        },
+        {
+          "prices": [
+            "20.00",
+            "3.34",
+            "1.33"
+          ],
+          "line": "4",
+          "outcomeLabels": [
+            "4 Player1",
+            "4 draw",
+            "4 Player2"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "4 Player1",
+              "price": "20.00"
+            },
+            {
+              "side": null,
+              "label": "4 draw",
+              "price": "3.34"
+            },
+            {
+              "side": null,
+              "label": "4 Player2",
+              "price": "1.33"
+            }
+          ],
+          "display": "4 Player1 20.00 / 4 draw 3.34 / 4 Player2 1.33"
+        }
+      ]
+    },
+    {
+      "name": "1st set - 1 Game Score After 3 Points",
+      "lines": [
+        {
+          "prices": [
+            "20.00",
+            "19.93",
+            "6.28",
+            "1.00"
+          ],
+          "line": "1",
+          "outcomeLabels": [
+            "40-0",
+            "30-15",
+            "15-30",
+            "0-40"
+          ],
+          "outcomes": [
+            {
+              "side": null,
+              "label": "40-0",
+              "price": "20.00"
+            },
+            {
+              "side": null,
+              "label": "30-15",
+              "price": "19.93"
+            },
+            {
+              "side": null,
+              "label": "15-30",
+              "price": "6.28"
+            },
+            {
+              "side": null,
+              "label": "0-40",
+              "price": "1.00"
+            }
+          ],
+          "display": "40-0 20.00 / 30-15 19.93 / 15-30 6.28 / 0-40 1.00"
+        }
+      ]
+    }
+  ]
+}

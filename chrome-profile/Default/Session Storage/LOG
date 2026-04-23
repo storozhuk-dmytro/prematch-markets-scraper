@@ -1,0 +1,9 @@
+2026/04/22-22:16:45.165 44bf0e Reusing MANIFEST /Users/storm/prematch-markets-scraper/chrome-profile/Default/Session Storage/MANIFEST-000001
+2026/04/22-22:16:45.165 44bf0e Recovering log #199
+2026/04/22-22:16:45.166 44bf0e Level-0 table #202: started
+2026/04/22-22:16:45.171 44bf0e Level-0 table #202: 39797 bytes OK
+2026/04/22-22:16:45.171 44bf0e Recovering log #201
+2026/04/22-22:16:45.172 44bf0e Reusing old log /Users/storm/prematch-markets-scraper/chrome-profile/Default/Session Storage/000201.log 
+2026/04/22-22:16:45.174 44bf0e Delete type=0 #199
+2026/04/22-22:16:50.149 44bf11 Level-0 table #204: started
+2026/04/22-22:16:50.151 44bf11 Level-0 table #204: 39649 bytes OK

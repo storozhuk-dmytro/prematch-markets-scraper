@@ -1,0 +1,13 @@
+2026/04/22-22:06:41.001 44830b Reusing MANIFEST /Users/storm/prematch-markets-scraper/chrome-profile/Default/Session Storage/MANIFEST-000001
+2026/04/22-22:06:41.002 44830b Recovering log #195
+2026/04/22-22:06:41.002 44830b Level-0 table #198: started
+2026/04/22-22:06:41.009 44830b Level-0 table #198: 39599 bytes OK
+2026/04/22-22:06:41.010 44830b Recovering log #197
+2026/04/22-22:06:41.010 44830b Reusing old log /Users/storm/prematch-markets-scraper/chrome-profile/Default/Session Storage/000197.log 
+2026/04/22-22:06:41.014 44830b Delete type=0 #195
+2026/04/22-22:07:10.665 44830f Level-0 table #200: started
+2026/04/22-22:07:10.667 44830f Level-0 table #200: 39610 bytes OK
+2026/04/22-22:07:10.669 44830b Current memtable full; waiting...
+2026/04/22-22:07:10.671 44830f Delete type=0 #197
+2026/04/22-22:07:10.675 44830f Level-0 table #202: started
+2026/04/22-22:07:10.682 44830f Level-0 table #202: 39797 bytes OK

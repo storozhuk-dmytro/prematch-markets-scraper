@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --check /Users/storm/prematch-markets-scraper/scrape.mjs)",
+      "Bash(node --check /Users/storm/prematch-markets-scraper/jsonExtract.mjs)",
+      "Bash(node *)",
+      "Bash(curl -s \"https://fonbet.com.cy/api/v1/events/64318097\" -H \"Accept: application/json\" -H \"User-Agent: Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\) AppleWebKit/537.36\")",
+      "Bash(npx playwright *)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3)",
+      "Bash(grep -oE \"[A-Za-z0-9_ $'-]*[Ww]ill be behind on sets but will win the match\")",
+      "Bash(awk 'BEGIN{skip=0} /^──/{skip=0} {if\\(!skip\\) print}')",
+      "Bash(awk '/── total sets/,/^$/')",
+      "Bash(awk '/correct/{p=1} p&&/^$/{p=0} p')",
+      "Bash(awk '/set handicap|game handicap/,/^$/')",
+      "Bash(awk '/handicap/,/^── /')"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "prematch-markets-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "node scrape.mjs",
+    "install-browsers": "playwright install chromium",
+    "fonbet": "node scrape.mjs \"https://fonbet.com.cy/sports/tennis/25039/64368466?mode=1\" --wait-for-close --profile-dir ./chrome-profile --url-filter events/event --out markets-fonbet.json",
+    "databet": "node scrape.mjs \"https://cms-betting-spa-v2.bs.databet.one/en/sports/prematch/match/emma-raducanu-vs-alex-martinez-23-04\" --headed --out markets-databet.json",
+    "compare": "node compare.mjs markets-fonbet.json markets-databet.json"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0",
+    "playwright-extra": "^4.3.6",
+    "playwright-extra-plugin-stealth": "^0.0.1",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}

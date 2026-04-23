@@ -1,0 +1,32 @@
+# Згенеровано з markets-fonbet.json — markets.length = 25 (унікальних назв теж 25).
+# Оновити: node scripts/fonbet-market-list.mjs markets-fonbet.json
+#
+# Якщо в інтерфейсі Fonbet бачиш 27 блоків — це не той самий підрахунок, що
+# "один запис у JSON = один маркет": на сайті окремо рахують підблоки, дубль
+# вкладок, або два маркети ще не потрапили в API-відповідь скрейпера.
+
+01. Correct score (Player 1)
+02. Correct score (Player 1) in 1st set
+03. Correct score (Player 2)
+04. Correct score (Player 2) in 1st set
+05. Exact games in 1st set
+06. Handicap
+07. Handicap in 1st set
+08. Intermediate state in 1st set
+09. Result
+10. Result and total games
+11. Result and total games in 1st set
+12. Result in 1st set
+13. Score after 2 sets
+14. Score states in 1st set
+15. Set - Match
+16. Set handicap
+17. Statistics
+18. Player 1 total games
+19. Player 1 total games in 1st set
+20. Player 2 total games
+21. Player 2 total games in 1st set
+22. Total games
+23. Total games in 1st set
+24. Total range in 1st set
+25. Total sets
